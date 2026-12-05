@@ -1,0 +1,112 @@
+{
+  "extensions": [
+    {
+      "description": "Reads macOS Mach-O executables and libraries (x86-64, arm64; universal binaries) into sections, symbols, imports and exports.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.macho-1.0.0.vmodule",
+      "homepage": null,
+      "id": "ve.module.macho",
+      "kind": "module",
+      "name": "Mach-O format",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.macho.md",
+      "sha256": "33b989e67dea4cea2479dae15996aaa837467b1593de3376318d94d1da45f3ef",
+      "signed": true,
+      "size": 361612,
+      "version": "1.0.0"
+    },
+    {
+      "description": "Opens raw machine code without a container (shellcode, payloads, firmware blobs) as x86-64 or x86. Files named .sc, .shellcode, .bin or .raw; base address in the name as @0x…",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.shellcode-1.0.0.vmodule",
+      "homepage": null,
+      "id": "ve.module.shellcode",
+      "kind": "module",
+      "name": "Raw code / shellcode",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.shellcode.md",
+      "sha256": "dd0057df731f8b2eb3bcee84dc541e1202babd6fab1897fe2f0c6d9f46ced379",
+      "signed": true,
+      "size": 314955,
+      "version": "1.0.0"
+    },
+    {
+      "category": "ctf",
+      "description": "Finds flags: flag patterns, Base64/hex/ROT13/reversed encodings, single-byte XOR brute force; rebuilds character-by-character checks and stack strings from a function.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.ctf-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.ctf",
+      "kind": "plugin",
+      "name": "CTF helper",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.ctf.md",
+      "sha256": "9059c7cd7e086804d63e03e05dce184f488c337a63f2895e9385cddb20397ca8",
+      "signed": true,
+      "size": 332073,
+      "version": "1.0.0"
+    },
+    {
+      "category": "interop",
+      "description": "Exports functions, your renames and comments as ready-to-run scripts for IDA Pro, Ghidra, Binary Ninja, rizin/radare2 and an x64dbg database, rebased automatically to the address the other tool uses.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.export-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.export",
+      "kind": "plugin",
+      "name": "Disassembler export",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.export.md",
+      "sha256": "5d9dc869f3eb4ebdde49833576e3ea44cc5dfc154b9a32d4ceb3cdce0609c148",
+      "signed": true,
+      "size": 336787,
+      "version": "1.0.0"
+    },
+    {
+      "category": "threat-intel",
+      "description": "Extracts indicators of compromise — URLs, domains, IPs, e-mail, Tor addresses, paths, named pipes, registry keys, hashes, Bitcoin/Ethereum/Monero wallets, user agents — marks common benign infrastructure and exports CSV, JSON and STIX 2.1.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.ioc-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.ioc",
+      "kind": "plugin",
+      "name": "IOC extractor",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.ioc.md",
+      "sha256": "aa29a3d24a4825a625ad6e7e4747f4877e0602254bb97361659827c36ca9f05d",
+      "signed": true,
+      "size": 359874,
+      "version": "1.0.0"
+    },
+    {
+      "category": "visual",
+      "description": "Visual plugin: adds the themes Neon Noir (cyan and magenta on black glass) and Amber Terminal (phosphor amber, CRT style). No program, no permissions.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.themes.neon-pack-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.themes.neon-pack",
+      "kind": "plugin",
+      "name": "Neon theme pack",
+      "platforms": [
+        "any"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.themes.neon-pack.md",
+      "sha256": "6ebef199401298159c6c2e5e5e7e7345befd959c9f20a0bfe4d7915fc2e08fbb",
+      "signed": true,
+      "size": 2164,
+      "version": "1.0.0"
+    }
+  ],
+  "generated_by": "vether 1.0.0-beta.1",
+  "schema": "ve.extension-index/1"
+}
