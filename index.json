@@ -1,6 +1,81 @@
 {
   "extensions": [
     {
+      "category": "kernel",
+      "description": "Kernel debugging over the GDB remote serial protocol: QEMU's gdbstub (also stopped at reset), KGDB on a serial line exposed as TCP, or any RSP stub. Registers from the target description, memory, software and hardware breakpoints, watchpoints, continue, step, path recording, CPUs and stack walks. Connects only to the address of the test environment.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.debug-gdb-1.0.0.vmodule",
+      "homepage": "https://github.com/dotbinKing/vast-ether",
+      "id": "ve.module.debug-gdb",
+      "kind": "module",
+      "name": "GDB remote debugging",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.debug-gdb.md",
+      "sha256": "12c03ed7e0dd616b83f359514d89b560772a45c50ee0beb74d5320892a394a40",
+      "signed": true,
+      "size": 817734,
+      "version": "1.0.0"
+    },
+    {
+      "category": "kernel",
+      "description": "Windows kernel debugging and crash-dump analysis through kd.exe from Debugging Tools for Windows (WinDbg): KDNET and serial-pipe transports, registers, stacks, loaded modules, memory, breakpoints and !analyze -v. Needs Windows and kd.exe.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.debug-kd-1.0.0.vmodule",
+      "homepage": "https://github.com/dotbinKing/vast-ether",
+      "id": "ve.module.debug-kd",
+      "kind": "module",
+      "name": "KD / WinDbg debugging",
+      "platforms": [
+        "windows"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.debug-kd.md",
+      "sha256": "ba95ce6f59471c346bceb6f8029e9776f8f0d17e248a6d8c4f1270419f36cb55",
+      "signed": true,
+      "size": 489257,
+      "version": "1.0.0"
+    },
+    {
+      "category": "kernel",
+      "description": "Linux kernel support for the Kernel Research workspace: bzImage decompression (gzip, xz, lzma, zstd, lz4), symbols recovered from kallsyms in stripped images, System.map and /proc/kallsyms, BTF and DWARF structure layouts, source lines, .config and embedded configuration with sanitizer detection, crash and sanitizer reports (KASAN, KCSAN, KMSAN, UBSAN, KFENCE, lockdep), and the interface inventory with network reachability.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.kernel-linux-1.0.0.vmodule",
+      "homepage": "https://github.com/dotbinKing/vast-ether",
+      "id": "ve.module.kernel-linux",
+      "kind": "module",
+      "name": "Linux kernel",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.kernel-linux.md",
+      "sha256": "8317537bbf2e86f9fc2fa907ca510dad31ccc1dca0a9300e2df3019e62f52d56",
+      "signed": true,
+      "size": 1752069,
+      "version": "1.0.0"
+    },
+    {
+      "category": "kernel",
+      "description": "Windows kernel support for the Kernel Research workspace: driver interfaces (devices, symbolic links, SDDL, IRP dispatch routines, IOCTL codes with transfer method and access, NDIS/WFP/WSK/minifilter/VMBus registrations), kernel dump headers, bug-check analysis (!analyze -v), PDB public symbols and type layouts, and command plans for kernel debugging, Driver Verifier and ETW.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.kernel-windows-1.0.0.vmodule",
+      "homepage": "https://github.com/dotbinKing/vast-ether",
+      "id": "ve.module.kernel-windows",
+      "kind": "module",
+      "name": "Windows kernel",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.kernel-windows.md",
+      "sha256": "ca3d4e99d11306e6218ff74b54917f143751fa131767830905c6687dd4a5b2bc",
+      "signed": true,
+      "size": 1306169,
+      "version": "1.0.0"
+    },
+    {
       "description": "Reads macOS Mach-O executables and libraries (x86-64, arm64; universal binaries) into sections, symbols, imports and exports.",
       "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.module.macho-1.0.0.vmodule",
       "homepage": null,
@@ -89,6 +164,101 @@
       "version": "1.0.0"
     },
     {
+      "category": "kernel",
+      "dependencies": [
+        {
+          "id": "ve.module.kernel-linux",
+          "kind": "module",
+          "optional": false,
+          "platforms": [],
+          "purpose": "Linux kernel images, symbols, BTF/DWARF, crash reports, interfaces",
+          "version": ">=1.0.0"
+        },
+        {
+          "id": "ve.module.kernel-windows",
+          "kind": "module",
+          "optional": false,
+          "platforms": [],
+          "purpose": "Windows drivers, dumps, bug checks, PDB symbols",
+          "version": ">=1.0.0"
+        },
+        {
+          "id": "ve.module.debug-gdb",
+          "kind": "module",
+          "optional": false,
+          "platforms": [],
+          "purpose": "kernel debugging over GDB remote (QEMU gdbstub, KGDB)",
+          "version": ">=1.0.0"
+        },
+        {
+          "id": "ve.module.debug-kd",
+          "kind": "module",
+          "optional": false,
+          "platforms": [
+            "windows"
+          ],
+          "purpose": "Windows kernel debugging through kd.exe",
+          "version": ">=1.0.0"
+        }
+      ],
+      "description": "Unlocks the Kernel Research workspace for Linux and Windows kernels: kernel debugging (GDB/KGDB/QEMU gdbstub, KD/WinDbg), isolated test environments, instrumentation (KASAN, KCSAN, KMSAN, UBSAN, lockdep, KCOV, Driver Verifier, ETW), traces and the Path Traveller, the interface explorer with network-reachable entry points first, syzkaller integration, crash analysis and grouping, symbol and memory explorers, and reproducible reports. Platform work is done by its modules, installed with it.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.kernel-research-1.0.0.vplugin",
+      "homepage": "https://github.com/dotbinKing/vast-ether",
+      "id": "ve.plugin.kernel-research",
+      "kind": "plugin",
+      "name": "VAST ETHER – Kernel Research Extension",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.plugin.kernel-research.md",
+      "sha256": "83cbf85c8fc25d6b7f361d999fdc960c9e85960378924b7576301b0f4de6135a",
+      "signed": true,
+      "size": 1128627,
+      "version": "1.0.0"
+    },
+    {
+      "category": "analysis",
+      "description": "Reference plugin in Python without the SDK: rates the calls a function makes against a list of risky APIs. Shows that plugins can be written in any language.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.reference.api-risk-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.reference.api-risk",
+      "kind": "plugin",
+      "name": "API risk (Python)",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "publisher": "VAST ETHER",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.reference.api-risk.md",
+      "sha256": "ea7c68d4f05f1fe674acd2feb7ad60318cc7ea47c7a3f119e15323f5b7793d9b",
+      "signed": true,
+      "size": 3326,
+      "version": "1.0.0"
+    },
+    {
+      "category": "analysis",
+      "description": "Byte entropy of functions and whole binaries. Flags regions that look packed or encrypted.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.reference.entropy-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.reference.entropy",
+      "kind": "plugin",
+      "name": "Entropy",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "publisher": "VAST ETHER",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.reference.entropy.md",
+      "sha256": "8959842e5d18e4f1d459e746c05cff46747857f9c053661014a040ea5e35e6be",
+      "signed": true,
+      "size": 622950,
+      "version": "1.0.0"
+    },
+    {
       "category": "visual",
       "description": "Visual plugin: adds the themes Neon Noir (cyan and magenta on black glass) and Amber Terminal (phosphor amber, CRT style). No program, no permissions.",
       "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/ve.themes.neon-pack-1.0.0.vplugin",
@@ -107,6 +277,6 @@
       "version": "1.0.0"
     }
   ],
-  "generated_by": "vether 1.0.0-beta.1",
+  "generated_by": "vether 1.0.0-beta.3",
   "schema": "ve.extension-index/1"
 }
