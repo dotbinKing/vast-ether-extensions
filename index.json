@@ -267,7 +267,9 @@
    "kind": "plugin",
    "name": "Anti-Matter theme",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "6f961abf8540bacb39eda14a92adbe637bfc3bb2df5f411cd97a68d3f45bd1d4",
@@ -285,7 +287,9 @@
    "kind": "plugin",
    "name": "Bytes from Hell theme",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "68b9d67d3135d32df20fbd726d313857d20713b8364e3c60b9aa25819eae528e",
@@ -303,7 +307,9 @@
    "kind": "plugin",
    "name": "Classic themes",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "afa6d1610d92218cea4c70ced33464f6ac6756334b6628c246ae0a39446f9efc",
@@ -321,7 +327,9 @@
    "kind": "plugin",
    "name": "Crystal Clear theme",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "fc9a94011bbe45362b085779e102a7d65cc72e29d5d5f5a0b35d473bbe5acee0",
@@ -339,7 +347,9 @@
    "kind": "plugin",
    "name": "Gray Crow theme",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "95bd4fd39444118044f8821db61b8292b11f131858d5faa0aebdceba4849bca3",
@@ -357,7 +367,9 @@
    "kind": "plugin",
    "name": "Neon theme pack",
    "platforms": [
-    "any"
+    "windows",
+    "linux",
+    "macos"
    ],
    "publisher": "Marlon Ciesielski",
    "sha256": "6ebef199401298159c6c2e5e5e7e7345befd959c9f20a0bfe4d7915fc2e08fbb",
