@@ -153,8 +153,8 @@
     },
     {
       "category": "visual",
-      "description": "Visual plugin: the dark theme Gray Crow. Grey dusk behind the panels: bare trees in the fog, a crow on a dead branch that now and then opens its eyes or leans forward, black feathers falling slowly. No program, no permissions.",
-      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.gray-crow-1.1.0.vplugin",
+      "description": "Visual plugin: the dark theme Gray Crow. A foggy evening in blue-grey behind the panels: bare trees in the mist, a crow on a dead branch that now and then opens its eyes or leans forward, black feathers falling slowly. No program, no permissions.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.gray-crow-1.2.0.vplugin",
       "homepage": null,
       "id": "ve.themes.gray-crow",
       "kind": "plugin",
@@ -166,10 +166,10 @@
       ],
       "publisher": "Marlon Ciesielski",
       "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.gray-crow.md",
-      "sha256": "95bd4fd39444118044f8821db61b8292b11f131858d5faa0aebdceba4849bca3",
+      "sha256": "e9d190de5b3d95ef0afb5fc8a861ef5eb4e816a69c1921e0f5adc29a75c09132",
       "signed": true,
-      "size": 2104,
-      "version": "1.1.0"
+      "size": 3110,
+      "version": "1.2.0"
     },
     {
       "category": "visual",
