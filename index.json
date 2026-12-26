@@ -1,6 +1,42 @@
 {
   "extensions": [
     {
+      "description": "Opens Windows programs whose header was erased or damaged, and images copied out of memory, where the sections lie at their addresses instead of their places in the file.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/modules/ve.module.mapped-1.0.0.vmodule",
+      "homepage": null,
+      "id": "ve.module.mapped",
+      "kind": "module",
+      "name": "Damaged or dumped PE",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/modules/ve.module.mapped.md",
+      "sha256": "a6b735ffbf34e00eabaa984da6f59ad2e5a51e7f5ed5ae383a400a7099bcd226",
+      "signed": true,
+      "size": 559705,
+      "version": "1.0.0"
+    },
+    {
+      "description": "Opens dumps of a process (.dmp, .mdmp) as a program: all stored memory at its address, sections and exports of the loaded modules, and the place of the error as the entry. For applications, x64 and x86.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/modules/ve.module.minidump-1.0.0.vmodule",
+      "homepage": null,
+      "id": "ve.module.minidump",
+      "kind": "module",
+      "name": "Windows minidump",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/modules/ve.module.minidump.md",
+      "sha256": "bdf194590eee9655fa4399675cd28f70f88e97e954093e5eaa4ed3219f16a15e",
+      "signed": true,
+      "size": 588589,
+      "version": "1.0.0"
+    },
+    {
       "description": "Opens raw machine code without a container (shellcode, payloads, firmware blobs) as x86-64 or x86. Files named .sc, .shellcode, .bin or .raw; base address in the name as @0x…",
       "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/modules/ve.module.shellcode-1.0.0.vmodule",
       "homepage": null,
@@ -15,6 +51,63 @@
       "sha256": "dd0057df731f8b2eb3bcee84dc541e1202babd6fab1897fe2f0c6d9f46ced379",
       "signed": true,
       "size": 314955,
+      "version": "1.0.0"
+    },
+    {
+      "category": "analysis",
+      "description": "Finds programs, archives, pictures, documents, databases and certificates stored in a program or behind it, with their true size, and writes a small script that cuts them out.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.carve-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.carve",
+      "kind": "plugin",
+      "name": "Files inside files",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.carve.md",
+      "sha256": "238ecaa958869ae39f9f3ef36f720e227dc2b8a1db8c11125aed778e1d6f4a41",
+      "signed": true,
+      "size": 647310,
+      "version": "1.0.0"
+    },
+    {
+      "category": "analysis",
+      "description": "Reads the type information of Microsoft, GCC and Clang: classes, their bases and tables of virtual functions. Names the tables in the listing and draws the hierarchy (text, CSV, Mermaid).",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.cpp-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.cpp",
+      "kind": "plugin",
+      "name": "C++ classes",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.cpp.md",
+      "sha256": "cc60d1f6f5f73f3e9ae087af1d922772c8571b4d1a9f373cd56d10e58159f2f2",
+      "signed": true,
+      "size": 677275,
+      "version": "1.0.0"
+    },
+    {
+      "category": "crypto",
+      "description": "Names the cryptography built into a program by its tables, constants and curves (AES, SHA, MD5, DES, Blowfish, ChaCha20, SM4, Ed25519, …), with address and function, and finds stored keys and certificates. Says what is outdated.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.crypto-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.crypto",
+      "kind": "plugin",
+      "name": "Crypto finder",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.crypto.md",
+      "sha256": "5ba4f79fe50545a8be4c3a43c4c5f5789dd4e2f1dec5c95e8f4e8efc0e46f172",
+      "signed": true,
+      "size": 669474,
       "version": "1.0.0"
     },
     {
@@ -69,6 +162,63 @@
       "sha256": "aa29a3d24a4825a625ad6e7e4747f4877e0602254bb97361659827c36ca9f05d",
       "signed": true,
       "size": 359874,
+      "version": "1.0.0"
+    },
+    {
+      "category": "security",
+      "description": "Lists the libraries built into a program with their versions, from version texts, paths of Rust crates and the module list of Go, points out outdated ones, and writes CycloneDX 1.5 and CSV.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.sbom-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.sbom",
+      "kind": "plugin",
+      "name": "Bill of materials",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.sbom.md",
+      "sha256": "edc46f299ffd9f436308bb23e6919da748e01dab9e01d0aac40c767c173c2a16",
+      "signed": true,
+      "size": 666162,
+      "version": "1.0.0"
+    },
+    {
+      "category": "security",
+      "description": "Finds keys, tokens and passwords left in a program: AWS, Google, GitHub, GitLab, Slack, Stripe, Azure, npm, private keys, JSON web tokens, passwords in addresses and settings. Samples and placeholders are left out; reports show only the beginning.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.secrets-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.secrets",
+      "kind": "plugin",
+      "name": "Secrets finder",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.secrets.md",
+      "sha256": "55562392f384879f6aab687cb533e00ca2313d9e2ce404822e26e8d4dfd6157e",
+      "signed": true,
+      "size": 654293,
+      "version": "1.0.0"
+    },
+    {
+      "category": "threat-intel",
+      "description": "Writes a YARA rule for a function (addresses and distances become wildcards, so that it finds other builds too) or for the whole program from its own texts.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.yara-1.0.0.vplugin",
+      "homepage": null,
+      "id": "ve.plugin.yara",
+      "kind": "plugin",
+      "name": "YARA rule maker",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "publisher": "Marlon Ciesielski",
+      "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/plugins/ve.plugin.yara.md",
+      "sha256": "3f77ae0a918ecc31b49900f08f23685bd07505ac0ec3ed3b958de3aa702f52a4",
+      "signed": true,
+      "size": 654055,
       "version": "1.0.0"
     },
     {
@@ -173,8 +323,8 @@
     },
     {
       "category": "visual",
-      "description": "Visual plugin: adds the themes Neon Noir (cyan and magenta on black glass) and Amber Terminal (phosphor amber, CRT style). No program, no permissions.",
-      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack-1.0.0.vplugin",
+      "description": "Visual plugin: adds the themes Neon Noir (cyan and magenta on black glass) and Amber (light through old resin, with bubbles caught inside). No program, no permissions.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack-1.1.0.vplugin",
       "homepage": null,
       "id": "ve.themes.neon-pack",
       "kind": "plugin",
@@ -186,10 +336,10 @@
       ],
       "publisher": "Marlon Ciesielski",
       "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack.md",
-      "sha256": "6ebef199401298159c6c2e5e5e7e7345befd959c9f20a0bfe4d7915fc2e08fbb",
+      "sha256": "8bddecf8d1ae1a0184f9329f897cc22de777043ee2a39ce824de1a6a1d9a2de9",
       "signed": true,
-      "size": 2164,
-      "version": "1.0.0"
+      "size": 2808,
+      "version": "1.1.0"
     },
     {
       "category": "visual",
@@ -212,6 +362,6 @@
       "version": "1.0.0"
     }
   ],
-  "generated_by": "vether 1.2.0",
+  "generated_by": "vether 1.5.0",
   "schema": "ve.extension-index/1"
 }
