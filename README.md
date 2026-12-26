@@ -8,7 +8,7 @@ In VAST ETHER open *Modules & Plugins → Get extensions*, choose *Refresh sourc
 | --- | --- |
 | [`plugins/`](plugins) | Functions: [crypto finder](plugins/ve.plugin.crypto.md), [secrets finder](plugins/ve.plugin.secrets.md), [YARA rule maker](plugins/ve.plugin.yara.md), [bill of materials](plugins/ve.plugin.sbom.md), [files inside files](plugins/ve.plugin.carve.md), [C++ classes](plugins/ve.plugin.cpp.md), [indicators of compromise](plugins/ve.plugin.ioc.md), [CTF helpers](plugins/ve.plugin.ctf.md), [export to other tools](plugins/ve.plugin.export.md) |
 | [`modules/`](modules) | File formats: [raw machine code](modules/ve.module.shellcode.md), [Windows minidump](modules/ve.module.minidump.md), [damaged or dumped PE](modules/ve.module.mapped.md) |
-| [`themes/`](themes) | Looks: [Anti-Matter](themes/ve.themes.anti-matter.md), [Bytes from Hell](themes/ve.themes.bytes-from-hell.md), [Classic](themes/ve.themes.classic.md), [Crystal Clear](themes/ve.themes.crystal-clear.md), [Gray Crow](themes/ve.themes.gray-crow.md), [Neon pack](themes/ve.themes.neon-pack.md), [Rabbit Hole](themes/ve.themes.rabbit-hole.md) |
+| [`themes/`](themes) | Looks: [Amber and Neon Noir](themes/ve.themes.neon-pack.md), [Anti-Matter](themes/ve.themes.anti-matter.md), [Bytes from Hell](themes/ve.themes.bytes-from-hell.md), [Classic](themes/ve.themes.classic.md), [Crystal Clear](themes/ve.themes.crystal-clear.md), [Gray Crow](themes/ve.themes.gray-crow.md), [Rabbit Hole](themes/ve.themes.rabbit-hole.md) |
 
 VAST ETHER is for applications on Windows and Linux. Kernel research is not part of it any more, so its packages are gone from here.
 

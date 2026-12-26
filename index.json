@@ -239,6 +239,9 @@
       "sha256": "7df566a4acd51c860a946967637d89f28302e6f3f822babcc01fcc667389aaf2",
       "signed": true,
       "size": 2903,
+      "themes": [
+        "Anti-Matter"
+      ],
       "version": "1.3.0"
     },
     {
@@ -259,6 +262,9 @@
       "sha256": "09197b55801ef4d4794c22ccca2f10c15ee6652e2c98c84705f898bd38d36509",
       "signed": true,
       "size": 2979,
+      "themes": [
+        "Bytes from Hell"
+      ],
       "version": "1.3.0"
     },
     {
@@ -279,6 +285,10 @@
       "sha256": "afa6d1610d92218cea4c70ced33464f6ac6756334b6628c246ae0a39446f9efc",
       "signed": true,
       "size": 2400,
+      "themes": [
+        "Rage",
+        "Green Goblin"
+      ],
       "version": "1.0.0"
     },
     {
@@ -299,6 +309,9 @@
       "sha256": "fc9a94011bbe45362b085779e102a7d65cc72e29d5d5f5a0b35d473bbe5acee0",
       "signed": true,
       "size": 1956,
+      "themes": [
+        "Crystal Clear"
+      ],
       "version": "1.1.0"
     },
     {
@@ -319,16 +332,19 @@
       "sha256": "e9d190de5b3d95ef0afb5fc8a861ef5eb4e816a69c1921e0f5adc29a75c09132",
       "signed": true,
       "size": 3110,
+      "themes": [
+        "Gray Crow"
+      ],
       "version": "1.2.0"
     },
     {
       "category": "visual",
-      "description": "Visual plugin: adds the themes Neon Noir (cyan and magenta on black glass) and Amber (light through old resin, with bubbles caught inside). No program, no permissions.",
-      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack-1.1.0.vplugin",
+      "description": "Visual plugin: adds the themes Amber 2 (light through old resin, with bubbles caught inside) and Neon Noir (cyan and magenta on black glass). No program, no permissions.",
+      "download": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack-1.1.1.vplugin",
       "homepage": null,
       "id": "ve.themes.neon-pack",
       "kind": "plugin",
-      "name": "Neon theme pack",
+      "name": "Amber and Neon Noir (themes)",
       "platforms": [
         "windows",
         "linux",
@@ -336,10 +352,14 @@
       ],
       "publisher": "Marlon Ciesielski",
       "readme": "https://github.com/dotbinKing/vast-ether-extensions/raw/main/themes/ve.themes.neon-pack.md",
-      "sha256": "8bddecf8d1ae1a0184f9329f897cc22de777043ee2a39ce824de1a6a1d9a2de9",
+      "sha256": "fc19216bedc4a9569390e782803cfc51d0ef343d24d031e6a938c341717585ce",
       "signed": true,
-      "size": 2808,
-      "version": "1.1.0"
+      "size": 3257,
+      "themes": [
+        "Neon Noir",
+        "Amber"
+      ],
+      "version": "1.1.1"
     },
     {
       "category": "visual",
@@ -359,9 +379,12 @@
       "sha256": "f89798b66afa9f29c106098f652e1d193b45f233482cd3f2a7e2dd3b4250d8a9",
       "signed": true,
       "size": 3107,
+      "themes": [
+        "Rabbit Hole"
+      ],
       "version": "1.0.0"
     }
   ],
-  "generated_by": "vether 1.5.0",
+  "generated_by": "vether 1.5.1",
   "schema": "ve.extension-index/1"
 }
